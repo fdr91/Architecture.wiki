@@ -117,4 +117,4 @@
 
 На шаге 5 соискатель отказывается от собеседования. Шаг 6 пропускается.
 
-![Диаграмма вариантов использования](http://s7.hostingkartinok.com/uploads/images/2015/03/d210d376abbc09fae52c58876d3b559a.png)
+![Диаграмма вариантов использования](http://s7.hostingkartinok.com/uploads/images/2015/03/44ebcb63df6499919e2f0e259bb302ff.jpg)
